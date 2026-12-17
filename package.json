@@ -1,0 +1,16 @@
+{
+  "name": "juicybumvid",
+  "version": "2.0.0",
+  "private": true,
+  "description": "JuicyBumVid - Direct Netlify media gallery (Functions v2 + Native Blobs)",
+  "scripts": {
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
