@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JuicyBumVid 🍑</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand">
+        <div class="brand-avatar" aria-label="JuicyBumVid logo">🍑</div>
+        <div class="brand-name">Juicy<span>Bum</span>Vid</div>
+      </a>
+      <div class="controls">
+        <input type="search" id="searchInput" class="search-input" placeholder="Search photos &amp; videos..." aria-label="Search posts" />
+        <nav class="tabs" aria-label="Media categories">
+          <button class="tab-btn active" data-filter="all">All</button>
+          <button class="tab-btn" data-filter="photo">Photos</button>
+          <button class="tab-btn" data-filter="video">Videos</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="galleryStatus" class="status-banner">Loading gallery...</div>
+    <section id="galleryGrid" class="gallery-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="postModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-sidebar">
+        <div class="modal-header">
+          <div>
+            <h2 id="modalTitle" class="card-title"></h2>
+            <div id="modalDate" class="card-date"></div>
+          </div>
+          <button class="close-btn" id="closeModal" aria-label="Close modal">&times;</button>
+        </div>
+        <div class="modal-info">
+          <p id="modalDesc"></p>
+          <div style="margin-top: 10px;">
+            <button id="modalLikeBtn" class="action-btn">❤️ <span id="modalLikeCount">0</span></button>
+          </div>
+        </div>
+        <div id="commentsList" class="comments-list"></div>
+        <form id="commentForm" class="comment-form">
+          <input type="text" id="hpWebsite" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="text" id="commentAuthor" class="input-field" placeholder="Your name (optional)" maxlength="40" />
+          <textarea id="commentText" class="textarea-field" rows="2" placeholder="Write a comment..." maxlength="500" required></textarea>
+          <button type="submit" class="btn-primary">Post Comment</button>
+          <div id="commentStatus" class="toast"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      JuicyBumVid is an independent visual gallery showcasing curated photography and short-form video moments designed for smooth viewing across phones, tablets, and desktop screens, with every item preserved inside a quiet digital <a href="/vault" class="subtle-inline">vault</a> of memories shared directly with visitors who stop by.
+    </p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+  </html>
+  
